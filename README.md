@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(max-width: 640px)" srcset="assets/cards/hero-mobile.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hero-dark.svg" /><img src="assets/cards/hero.svg" alt="Senior / Lead Frontend Engineer, open to lead and senior roles: remote, hybrid or relocation. Based in Tashkent, Uzbekistan. English C1, Russian native. Beside the title, a self-checkout kiosk takes a cash payment: cart, insert cash, change, thank you, then scanning the next items." width="780" /></picture>
+  <picture><source media="(max-width: 640px)" srcset="assets/cards/hero-mobile.svg" /><source media="(prefers-color-scheme: dark)" srcset="assets/cards/hero-dark.svg" /><img src="assets/cards/hero.svg" alt="Senior / Lead Frontend Engineer, open to lead and senior roles: remote, hybrid or relocation. Based in Almaty, Kazakhstan. English C1, Russian native. Beside the title, a self-checkout kiosk takes a cash payment: cart, insert cash, change, thank you, then scanning the next items." width="780" /></picture>
 </p>
 
 Frontend engineer with 8+ years of production experience. I build interfaces for hardware and software: self-checkout kiosks, autonomous cleaning robots, barcode scanners, online grocery, chatbot builders, and marketing platforms.

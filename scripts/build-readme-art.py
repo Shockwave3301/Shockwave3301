@@ -45,7 +45,7 @@ THEMES = {
 }
 
 # Shown under the headline: where I live, then languages with their levels.
-LOCATION = "Tashkent, Uzbekistan"
+LOCATION = "Almaty, Kazakhstan"
 LANGUAGES = [("English", "C1"), ("Russian", "Native")]
 
 # (logo file in assets/logos; company; years; role; what I built), oldest first. Dates come
